@@ -1,0 +1,219 @@
+.img-logo{
+    width:90px;
+    height: 90px;
+    border-radius: 100%;
+}
+.container{
+    width: 90%;
+}
+
+.img-card{
+    width: 800px;
+   height: 400px;
+  
+
+}
+.card-img-top{
+    width: 1295px;
+    height: 400px;
+}
+.card-img-bottom{
+    width: 1295px;
+    height: 400px;
+}
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+.kumar-one-regular {
+  font-family: "Kumar One", serif;
+  font-weight: 400;
+  font-style: normal;
+}
+.card-texte{
+
+    font-weight: 200;
+    font-size: 35px;
+}
+
+.card-titlee{
+     font-weight: 200;
+    font-size: 70px;
+}
+.cor{
+background-color: rgb(34, 32, 32);
+color:aliceblue
+}
+.faixa{
+     font-size: 90px;
+    text-align: center;
+    background-color: #a52a2a;
+ 
+    height: 90px;
+}
+
+.ver{
+
+    color:brown
+}
+
+.card-img-top {
+    width: 100%;
+    aspect-ratio: 740 / 445;
+    object-fit: cover;
+    object-position: center;
+}
+.fund-ver{
+    background-color: brown;
+    color:aliceblue
+}
+.cin{
+    color:rgb(34, 32, 32); 
+}
+.rodape {
+    display: block;
+
+    width: 100vw;
+    max-width: none;
+
+    margin: 0;
+
+    padding: 50px 5% 25px;
+
+    background-color: #111;
+
+    color: white;
+
+    box-sizing: border-box;
+}
+
+.rodape-conteudo {
+    width: 100%;
+    max-width: 1100px;
+
+    margin: 0 auto;
+
+    text-align: center;
+}
+
+.rodape h2 {
+    font-size: 30px;
+
+    margin-bottom: 15px;
+}
+
+.rodape p {
+    font-size: 16px;
+
+    line-height: 1.5;
+
+    color: #ccc;
+}
+
+.fontes {
+    display: flex;
+
+    justify-content: center;
+
+    gap: 30px;
+
+    flex-wrap: wrap;
+
+    margin: 30px 0;
+}
+
+.fontes a {
+    color: white;
+
+    text-decoration: none;
+
+    font-weight: bold;
+
+    transition: 0.3s;
+}
+
+.fontes a:hover {
+    color: #f5c400;
+
+    transform: scale(1.05);
+}
+
+.linha {
+    width: 100%;
+    height: 1px;
+
+    background-color: #444;
+
+    margin: 30px 0 20px;
+}
+
+.credito {
+    margin-bottom: 5px;
+}
+
+.direitos {
+    font-size: 14px !important;
+
+    color: #888 !important;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+body {
+    overflow-x: hidden;
+}
+
+.encerramento {
+    background-color: #222020;
+    color: white;
+    text-align: center;
+    padding: 60px 8%;
+}
+
+.encerramento h1 {
+    font-size: 45px;
+}
+
+.encerramento h2 {
+    color: brown;
+    font-size: 30px;
+    margin: 25px 0;
+}
+
+.encerramento h3 {
+    font-size: 24px;
+    margin: 25px 0;
+}
+
+.encerramento p {
+    font-size: 18px;
+    line-height: 1.7;
+    max-width: 850px;
+    margin: 20px auto;
+}
+
+@media (max-width: 768px) {
+    .encerramento h1 {
+        font-size: 30px;
+    }
+
+    .encerramento h2 {
+        font-size: 23px;
+    }
+
+    .encerramento h3 {
+        font-size: 20px;
+    }
+
+    .encerramento p {
+        font-size: 16px;
+    }
+}
